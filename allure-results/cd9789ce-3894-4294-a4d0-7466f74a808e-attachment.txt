@@ -1,0 +1,12 @@
+{
+  accessToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJlbW1haiIsImVtYWlsIjoiZW1tYS5taWxsZXJAeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1tYSIsImxhc3ROYW1lIjoiTWlsbGVyIiwiZ2VuZGVyIjoiZmVtYWxlIiwiaW1hZ2UiOiJodHRwczovL2R1bW15anNvbi5jb20vaWNvbi9lbW1hai8xMjgiLCJpYXQiOjE3OTY2MjEwODMsImV4cCI6MTc5NjYyNDY4M30.rNa2rxhD54tAVObwg3aG8rTp8iNNNaHbrXeuAsGicI4',
+  refreshToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJlbW1haiIsImVtYWlsIjoiZW1tYS5taWxsZXJAeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1tYSIsImxhc3ROYW1lIjoiTWlsbGVyIiwiZ2VuZGVyIjoiZmVtYWxlIiwiaW1hZ2UiOiJodHRwczovL2R1bW15anNvbi5jb20vaWNvbi9lbW1hai8xMjgiLCJpYXQiOjE3OTY2MjEwODMsImV4cCI6MTc5OTIxMzA4M30.C8C-fgjvh1pa-BkZ-FiOJTxoaPCH81j0ExSEtErbAyA',
+  id: 5,
+  username: 'emmaj',
+  email: 'emma.miller@x.dummyjson.com',
+  firstName: 'Emma',
+  lastName: 'Miller',
+  gender: 'female',
+  image: 'https://dummyjson.com/icon/emmaj/128'
+}
+--------=========---------

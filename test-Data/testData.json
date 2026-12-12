@@ -1,0 +1,31 @@
+{
+    "userData" : 
+    [
+        {
+              "username" : "standard_user" ,
+              "password" : "secret_sauce" ,
+              "expectedMsg" : "Success"
+        } ,
+        {
+              "username" : "locked_out_user" ,
+              "password" : "secret_sauce" ,
+              "expectedMsg" : "error"
+        } ,
+        {
+              "username" : "" ,
+              "password" : "" ,
+              "expectedMsg" : "error"
+        } ,
+        {
+              "username" : "performance_glitch_user" ,
+              "password" : "" ,
+              "expectedMsg" : "error"
+        } ,
+        {
+              "username" : "AAA" ,            
+              "password" : "" ,
+              "expectedMsg" : "error"
+        }
+
+    ]
+}

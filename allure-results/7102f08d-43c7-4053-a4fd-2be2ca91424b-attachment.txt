@@ -1,0 +1,13 @@
+{
+  accessToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJlbW1haiIsImVtYWlsIjoiZW1tYS5taWxsZXJAeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1tYSIsImxhc3ROYW1lIjoiTWlsbGVyIiwiZ2VuZGVyIjoiZmVtYWxlIiwiaW1hZ2UiOiJodHRwczovL2R1bW15anNvbi5jb20vaWNvbi9lbW1hai8xMjgiLCJpYXQiOjE3OTY2MjExMjQsImV4cCI6MTc5NjYyNDcyNH0.c5FIV9gSrnCXkm5m93cv3D3DXvnqibh1qNnmDcqbxBs',
+  refreshToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJlbW1haiIsImVtYWlsIjoiZW1tYS5taWxsZXJAeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1tYSIsImxhc3ROYW1lIjoiTWlsbGVyIiwiZ2VuZGVyIjoiZmVtYWxlIiwiaW1hZ2UiOiJodHRwczovL2R1bW15anNvbi5jb20vaWNvbi9lbW1hai8xMjgiLCJpYXQiOjE3OTY2MjExMjQsImV4cCI6MTc5OTIxMzEyNH0.Ra1I9LOHwro6P5iKFswd0pd2QH-2Fx92_24w512uDVw',
+  id: 5,
+  username: 'emmaj',
+  email: 'emma.miller@x.dummyjson.com',
+  firstName: 'Emma',
+  lastName: 'Miller',
+  gender: 'female',
+  image: 'https://dummyjson.com/icon/emmaj/128'
+}
+--------=========---------
+{ message: 'Invalid/Expired Token!' }

@@ -1,0 +1,31 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="26.456222">
+<testsuite name="day6-DialogueAlerts.spec.js" timestamp="2026-12-05T11:02:00.735Z" hostname="chromium" tests="3" failures="0" skipped="0" time="56.54" errors="0">
+<testcase name="Handling Simple Alert" classname="day6-DialogueAlerts.spec.js" time="18.225">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\day6-DialogueAlerts-Handling-Simple-Alert-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\day6-DialogueAlerts-Handling-Simple-Alert-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Handling Confirmation Alert" classname="day6-DialogueAlerts.spec.js" time="16.261">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\day6-DialogueAlerts-Handling-Confirmation-Alert-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\day6-DialogueAlerts-Handling-Confirmation-Alert-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Handling Prompt Alert" classname="day6-DialogueAlerts.spec.js" time="22.054">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\day6-DialogueAlerts-Handling-Prompt-Alert-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\day6-DialogueAlerts-Handling-Prompt-Alert-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

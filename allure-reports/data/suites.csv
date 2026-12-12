@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","21518","Handling Simple Alert","chromium","2026-12-05","passed","2026-12-05","","day6-DialogueAlerts.spec.js","",""
+"","21712","Handling Keyboard Actions","chromium","2026-12-05","passed","2026-12-05","","day8-MouseKeyAct.spec.js","",""
+"","30787","Handling Double Click Actions","chromium","2026-12-05","passed","2026-12-05","","day8-MouseKeyAct.spec.js","",""
+"","30747","Handling Mouse Actions","chromium","2026-12-05","passed","2026-12-05","","day8-MouseKeyAct.spec.js","",""
+"","26910","Handling Right Click Actions","chromium","2026-12-05","passed","2026-12-05","","day8-MouseKeyAct.spec.js","",""
+"","17663","Handling Confirmation Alert","chromium","2026-12-05","passed","2026-12-05","","day6-DialogueAlerts.spec.js","",""
+"","15611","Handling Prompt Alert","chromium","2026-12-05","passed","2026-12-05","","day6-DialogueAlerts.spec.js","",""
