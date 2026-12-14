@@ -52,7 +52,7 @@ await page.waitForTimeout(4000)
 
 //---------------------------------------------------------------------------------------------------------//
 
-test.only("Handling Date Picker2", async ({page}) => {
+test ("Handling Date Picker2", async ({page}) => {
 
 // browser
   await page.goto("https://testautomationpractice.blogspot.com/")
