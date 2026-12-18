@@ -1,0 +1,39 @@
+[
+  [
+    {
+      id: 1,
+      Emp_Salary: 15000,
+      Emp_Exp: 'Fresher',
+      Emp_Desg: 'Junior QA',
+      EmpId: 4
+    },
+    {
+      id: 2,
+      Emp_Salary: 25000,
+      Emp_Exp: '3 years',
+      Emp_Desg: 'Associate QA',
+      EmpId: 5
+    },
+    {
+      id: 3,
+      Emp_Salary: 35000,
+      Emp_Exp: '4 Years',
+      Emp_Desg: 'Senior QA',
+      EmpId: 2
+    },
+    {
+      id: 4,
+      Emp_Salary: 45000,
+      Emp_Exp: '5 years',
+      Emp_Desg: 'SDET',
+      EmpId: 1
+    }
+  ],
+  [
+    `id` INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+    `Emp_Salary` INT NOT NULL,
+    `Emp_Exp` VARCHAR(25),
+    `Emp_Desg` VARCHAR(40) NOT NULL,
+    `EmpId` INT NOT NULL
+  ]
+]

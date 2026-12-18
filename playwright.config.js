@@ -5,27 +5,28 @@ import { defineConfig, devices } from '@playwright/test';
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
  */
-import dotenv from 'dotenv';
-import path from 'path';
-import { json } from 'stream/consumers';
-dotenv.config({ path: path.resolve(__dirname, 'qa.env') });          //// Enviroment path
+import dotenv from 'dotenv';   //database enviroment path
+import path from 'path';      //libreary
+//import { json } from 'stream/consumers';
+dotenv.config({ path: path.resolve(__dirname, 'qa.env') });          //// Access Enviroment path
 
 /**
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
  
-   timeout : 12 * 10000,          // 2 min Single Test Case Timeout for Single Page 
-   globalTimeout : 6 * 10000,  //  6 * 6 * 1000 -- 36s applied Multiple Test Case in Entire Page   6*10000ss -- 1 min      ///
+   timeout : 12 * 10000,          /// 2 min Single Test Case Timeout for Single Page 
+   globalTimeout : 6 * 10000,  // 6 * 10000 -- 1 min applied Multiple Test Case in Entire Page, 6 * 6 * 1000 -- 36s
 
    expect:{
-         timeout : 10 * 1000      // Assertion Timeout -- 5s Default now I give 10s
+         timeout : 10 * 1000      /// Assertion Timeout -- 5s Default now I give 10s
    },
  
   testDir: './tests',
+
   /* Run tests in files in parallel */
   
-  fullyParallel: true,     // CPU count based, executed parallely in order , true means executed in randomly .   ///
+  fullyParallel: true,     //// based on CPU count, executed parallely in order , true means executed in randomly.
   //fullyParallel: false, 
 
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -46,7 +47,9 @@ export default defineConfig({
    reporter: [['html' , {open: 'never'}], ['allure-playwright']], /// never run html only allure run 
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
-  use: {
+  
+  use: {           // Use: Global Option for All Test
+
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 
@@ -65,7 +68,7 @@ export default defineConfig({
       name: 'chromium',
       
       use: { 
-        ...devices['Desktop Chrome'],
+        ...devices['iPhone 13'],                   /// Here changed, fixed device to run any code in below (tests/ folder) files
         baseURL : 'https://www.demoblaze.com/',
         headless : false 
       },

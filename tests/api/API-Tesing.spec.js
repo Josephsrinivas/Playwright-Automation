@@ -1,21 +1,21 @@
 
 
-import {test, expect, request} from "@playwright/test"  // Request here Applied means - it called as Library
+import {test, expect, request} from "@playwright/test"                // "Request" here Applied means - it called as Library
  
-const {api_EndPoint, api_addUser} = require("../../utils/endPoint")  // another way to import using JS library
+const {api_EndPoint, api_addUser} = require("../../utils/endPoint")  // another way to import using JS library., normal prev is import{}.
 
 
 
-test ("Get All User Datas" , async ({}) => {     // {Request} here means - fixture for API Testing 
+test ("Get All User Datas" , async ({}) => {               // {Request} inside {} here means - fixture for API Testing 
 
-    const apiRequest = await request.newContext()
+    const apiRequest = await request.newContext()         // its a only method used API
 
     const getResponse = await apiRequest.get(process.env.API_BASEURL + api_EndPoint.getAllUser)  
 
-    const getjsonBody = await getResponse.json()   // .json --> get reponse print to json format
+    const getjsonBody = await getResponse.json()         // .json --> get reponse print to json format
     console.log(getjsonBody)
 
-    expect(getResponse.status()).toBe(200)    // check resonse status & toBe value is true. 
+    expect(getResponse.status()).toBe(200)              // check resonse status & toBe value is true. 
 } )
 
 //console.log("*****************************************************************************")
@@ -150,7 +150,7 @@ test.only("Delete User Data" , async ({}) => {
 // Notes:
 // API request context its the same ONly method for API for request
 //process.env.API_BASEURL + api_EndPoint.getAllUser -- call Url in qa.env file  
-//                                                               + retrive utils Endpoint using method 
+//                                                               + fetch utils Endpoint using method 
 
 // Standard userid /Pasword == used by company owner client Id /Passowrd , its used AWS encrypted data
 //it not affect the general login users id /password data
