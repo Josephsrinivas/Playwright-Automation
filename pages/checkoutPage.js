@@ -3,7 +3,7 @@
 //--------- Page Contains locators and  page actions in .js file ------------------//
 
 import { BasePage } from "../utils/helper";
-import { userinfo } from "../test-Data/userDetails";
+//import { userinfo } from "../test-Data/userDetails";
 
 
 
@@ -35,22 +35,22 @@ export class Checkoutpage extends BasePage
 
                  await this.isVisible(this.popupDetails)
 
-     await this.fill(this.orderName , userinfo.fName)
+     await this.fill(this.orderName)
      //await this.waitForTimeout(2000)
 
-     await this.fill(this.orderCountry, userinfo.country)
+     await this.fill(this.orderCountry)
      //await this.waitForTimeout(2000)
 
-     await this.fill(this.orderCity, userinfo.city)
+     await this.fill(this.orderCity)
     // await this.waitForTimeout(2000)
 
-     await this.fill(this.orderCard, userinfo.cardNumber)
+     await this.fill(this.orderCard)
      //await this.waitForTimeout(2000)
 
-     await this.fill(this.orderMonth, userinfo.month)
+     await this.fill(this.orderMonth)
      //await this.waitForTimeout(2000)
 
-     await this.fill(this.orderYear, userinfo.year)
+     await this.fill(this.orderYear)
     // await this.waitForTimeout(2000)
 
 
