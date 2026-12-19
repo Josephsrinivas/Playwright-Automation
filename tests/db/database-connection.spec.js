@@ -17,23 +17,22 @@ test("CRUD Opertaions" , async ()=>{
                             Std_City varchar(50) not null )`)
 
 
-    //     //INSERT DATA                                                              //ID auto_increment
+    // INSERT DATA...                                                             //ID auto_increment
        await connectDB.execute(`INSERT INTO Students(Std_Name , Std_phn , Std_City )   
         VALUES ('Karthi', "123456789", "Villupuram"), ('Hari', "654895278", "Pondicherry"), 
         ('Madhavan', "7539514682", "Chennai"), ('AadiDev', "78635412", "Komarapalayam") ` )
 
-    //     //READ
+    // READ... Get all records from table 
        const data = await connectDB.execute(`SELECT * FROM Students`)
        console.log(data)
 
-    //     //UPDATE
-    await connectDB.execute(`UPDATE Students SET Std_Name="Vishnu"
-             where  Std_Name="Hari"`)
+    // UPDATE...
+    await connectDB.execute(`UPDATE Students SET Std_Name="Vishnu" where  Std_Name="Hari"`)
 
-    //TRUNCATE
+    // TRUNCATE... Delete All Records but keep only Table structure.
       await connectDB.execute(`truncate TABLE Students`)
 
-    //DELETE
+    // DELETE..
     await connectDB.execute(`DELETE from Students Where Std_ID = 2 `)
 
 })
