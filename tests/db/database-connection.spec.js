@@ -22,18 +22,17 @@ test("CRUD Opertaions" , async ()=>{
         VALUES ('Karthi', "123456789", "Villupuram"), ('Hari', "654895278", "Pondicherry"), 
         ('Madhavan', "7539514682", "Chennai"), ('AadiDev', "78635412", "Komarapalayam") ` )
 
-    // READ...
+    // READ... Get all records from table 
        const data = await connectDB.execute(`SELECT * FROM Students`)
        console.log(data)
 
     // UPDATE...
-    await connectDB.execute(`UPDATE Students SET Std_Name="Vishnu"
-             where  Std_Name="Hari"`)
+    await connectDB.execute(`UPDATE Students SET Std_Name="Vishnu" where  Std_Name="Hari"`)
 
-    // TRUNCATE...Delete all record but keep table only
+    // TRUNCATE... Delete All Records but keep only Table structure.
       await connectDB.execute(`truncate TABLE Students`)
 
-    // DELETE...
+    // DELETE..
     await connectDB.execute(`DELETE from Students Where Std_ID = 2 `)
 
 })
