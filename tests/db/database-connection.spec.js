@@ -30,7 +30,7 @@ test("CRUD Opertaions" , async ()=>{
     await connectDB.execute(`UPDATE Students SET Std_Name="Vishnu"
              where  Std_Name="Hari"`)
 
-    // TRUNCATE...
+    // TRUNCATE...Delete all record but keep table only
       await connectDB.execute(`truncate TABLE Students`)
 
     // DELETE...
